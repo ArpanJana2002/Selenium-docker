@@ -1,0 +1,40 @@
+# ===== Maven =====
+target/
+*.jar
+*.war
+*.class
+
+# ===== Eclipse =====
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+
+# ===== IntelliJ =====
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ===== TestNG Output =====
+test-output/
+
+# ===== Reports =====
+extent-reports/
+reports/
+
+# ===== Screenshots =====
+screenshots/
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== Environment / Secrets =====
+.env
+config.properties
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
